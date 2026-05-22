@@ -5,3 +5,5 @@ git branch -M main
 git remote add origin https://github.com/Arthurluis03/Github-.git
 git push -u origin main */
 
+@import url(/src/style/layout/header.css);
+@import url(/src/style/layout/global.css);
